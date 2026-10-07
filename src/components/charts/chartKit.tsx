@@ -26,11 +26,12 @@ export const POSITIVE = token("success");
 export const NEGATIVE = token("destructive");
 
 export const axisTick = {
-  fontSize: 10,
-  fill: alpha("muted-foreground", 90),
+  fontSize: 11,
+  fontWeight: 500,
+  fill: alpha("foreground", 78),
 } as const;
 
-export const gridStroke = alpha("border", 55);
+export const gridStroke = alpha("border", 75);
 export const hoverCursorFill = alpha("primary", 10);
 export const hoverCursorLine = {
   stroke: alpha("primary", 55),

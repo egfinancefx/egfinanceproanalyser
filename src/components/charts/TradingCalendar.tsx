@@ -202,7 +202,7 @@ export function TradingCalendar({ trades, onMonthSelect, selectedMonth, theme }:
           const dow = new Date(curYear, curMonth, day).getDay();
           const isWeekend = dow === 0 || dow === 6;
 
-          let bg = isWeekend ? (isDark ? "color-mix(in oklab, var(--foreground) 2%, transparent)" : "color-mix(in oklab, var(--foreground) 2%, transparent)") : (isDark ? "color-mix(in oklab, var(--card) 55%, transparent)" : "color-mix(in oklab, var(--foreground) 95%, transparent)");
+          let bg = isWeekend ? "color-mix(in oklab, var(--muted) 35%, transparent)" : (isDark ? "color-mix(in oklab, var(--card) 55%, transparent)" : "color-mix(in oklab, var(--card) 92%, transparent)");
           let border = isWeekend ? (isDark ? "color-mix(in oklab, var(--foreground) 3%, transparent)" : "color-mix(in oklab, var(--foreground) 4%, transparent)") : (isDark ? "color-mix(in oklab, var(--foreground) 6%, transparent)" : "color-mix(in oklab, var(--foreground) 8%, transparent)");
           let pnlColor = "var(--muted-foreground)";
           let glow = "none";
@@ -240,7 +240,7 @@ export function TradingCalendar({ trades, onMonthSelect, selectedMonth, theme }:
               {data && hoveredDay === key && (
                 <div className="absolute bottom-[105%] left-1/2 -translate-x-1/2 mb-2 z-50 pointer-events-none rounded-xl border border-primary/25 bg-popover/98 p-3 shadow-2xl backdrop-blur-md text-[11px] min-w-[160px] text-left leading-normal animate-fade-in"
                   style={{ 
-                    background: isDark ? "color-mix(in oklab, var(--card) 95%, transparent)" : "color-mix(in oklab, var(--foreground) 98%, transparent)",
+                    background: isDark ? "color-mix(in oklab, var(--card) 95%, transparent)" : "color-mix(in oklab, var(--card) 98%, transparent)",
                     color: isDark ? "var(--foreground)" : "var(--foreground)"
                   }}>
                   <p className="font-extrabold text-muted-foreground pb-1 border-b border-border/5 mb-1.5 text-[10px]">{key}</p>

@@ -34,7 +34,7 @@ export function HourlyChart({ data, lang }: { data: HourlyPerformance[]; lang: L
             <SeriesGradient id="hourAccent" color={token("accent")} from={95} to={30} />
           </defs>
           <CartesianGrid strokeDasharray="3 3" stroke={gridStroke} vertical={false} />
-          <XAxis dataKey="hour" tick={{ ...axisTick, fontSize: 9 }} tickLine={false} axisLine={false} />
+          <XAxis dataKey="hour" tick={{ ...axisTick, fontSize: 10 }} tickLine={false} axisLine={false} />
           <YAxis tickFormatter={(v) => `${v}`} tick={axisTick} tickLine={false} axisLine={false} width={55} />
           <Tooltip content={<TooltipContent />} cursor={{ fill: hoverCursorFill, radius: 4 }} />
           <Bar dataKey="profit" radius={[3, 3, 0, 0]} isAnimationActive animationDuration={CHART_DURATION * 1000} animationEasing="ease-out">
