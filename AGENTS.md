@@ -8,3 +8,6 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+## Theme rules
+- Apply app-wide dark readability through shared CSS tokens and dark-scoped text treatments, not page-specific palettes, so every view stays consistent while light mode remains independent.
