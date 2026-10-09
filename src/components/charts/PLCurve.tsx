@@ -110,7 +110,7 @@ export function PLCurve({ trades, initialBalance, theme }: PLCurveProps) {
     const win = d.tradeProfit >= 0;
     return (
       <div style={{
-        background: isDark ? "color-mix(in oklab, var(--card) 95%, transparent)" : "color-mix(in oklab, var(--card) 98%, transparent)",
+        background: isDark ? "color-mix(in oklab, var(--card) 95%, transparent)" : "color-mix(in oklab, var(--foreground) 98%, transparent)",
         border: `1px solid ${win ? "color-mix(in oklab, var(--success) 30%, transparent)" : "color-mix(in oklab, var(--destructive) 30%, transparent)"}`,
         borderRadius: 12,
         padding: "12px 16px",

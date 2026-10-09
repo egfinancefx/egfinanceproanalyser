@@ -5,8 +5,8 @@
 @custom-variant dark (&:is(.dark *));
 
 /*
- * DESIGN SYSTEM — "Refined Graphite"
- * Lifted graphite dark canvas, readable slate surfaces, existing colorful accents.
+ * DESIGN SYSTEM — "Midnight Indigo"
+ * Deep navy canvas, electric indigo accents, sky-blue secondary.
  * Headings: Space Grotesk. Body/UI: DM Sans. Numbers: JetBrains Mono.
  * All colors are oklch tokens; never hardcode colors in components.
  */
@@ -68,26 +68,25 @@
   --app-font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
   --app-font-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
 
-  --background: oklch(0.25 0.022 264);
+  --background: oklch(0.16 0.045 279);
   --foreground: oklch(0.96 0.012 275);
 
-  --surface: oklch(0.30 0.025 264);
-  --surface-raised: oklch(0.36 0.028 264);
+  --surface: oklch(0.21 0.052 279);
+  --surface-raised: oklch(0.25 0.058 279);
 
-  --card: oklch(0.32 0.025 264);
+  --card: oklch(0.21 0.05 279);
   --card-foreground: oklch(0.96 0.012 275);
-  --card-border: oklch(0.46 0.025 264);
+  --card-border: oklch(0.32 0.06 278);
 
-  --popover: oklch(0.34 0.025 264);
+  --popover: oklch(0.2 0.05 279);
   --popover-foreground: oklch(0.96 0.012 275);
 
   --primary: oklch(0.55 0.235 274);
   --primary-foreground: oklch(0.99 0 0);
-  --secondary: oklch(0.38 0.028 264);
+  --secondary: oklch(0.28 0.06 279);
   --secondary-foreground: oklch(0.92 0.02 275);
-  --muted: oklch(0.35 0.025 264);
-  --muted-foreground: oklch(0.84 0.018 264);
-  --readable-primary: oklch(0.79 0.11 274);
+  --muted: oklch(0.25 0.05 279);
+  --muted-foreground: oklch(0.72 0.035 275);
   --accent: oklch(0.75 0.14 234);
   --accent-foreground: oklch(0.17 0.05 279);
   --destructive: oklch(0.64 0.22 15);
@@ -95,8 +94,8 @@
   --success: oklch(0.76 0.15 163);
   --warning: oklch(0.83 0.16 84);
 
-  --border: oklch(0.46 0.025 264);
-  --input: oklch(0.49 0.025 264);
+  --border: oklch(0.31 0.055 278);
+  --input: oklch(0.33 0.06 278);
   --ring: oklch(0.55 0.235 274);
 
   --chart-1: oklch(0.55 0.235 274);
@@ -106,20 +105,9 @@
   --chart-5: oklch(0.64 0.22 15);
 
   --gradient-brand: linear-gradient(135deg, oklch(0.55 0.235 274), oklch(0.72 0.15 240));
-  --gradient-surface: linear-gradient(160deg, var(--card), var(--surface));
+  --gradient-surface: linear-gradient(160deg, oklch(0.22 0.055 279 / 0.9), oklch(0.18 0.05 279 / 0.75));
   --shadow-elevated: 0 24px 60px -24px oklch(0.1 0.06 279 / 0.9);
   --shadow-glow: 0 0 0 1px oklch(0.55 0.235 274 / 0.25), 0 18px 48px -20px oklch(0.55 0.235 274 / 0.55);
-}
-
-/* Secondary copy must remain readable even in legacy translucent utilities.
- * Keep these scoped to dark mode so the light theme remains unchanged. */
-:root:not(.light) [class*="text-muted-foreground/"],
-.dark [class*="text-muted-foreground/"] {
-  color: var(--muted-foreground);
-}
-:root:not(.light) .text-primary,
-.dark .text-primary {
-  color: var(--readable-primary);
 }
 
 /* ── LIGHT ── */
